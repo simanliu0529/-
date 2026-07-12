@@ -1,0 +1,8 @@
+# 数据目录（原始 JSONL + SQLite）
+2026*/
+__pycache__/
+*.pyc
+.vscode/
+
+# 导出目录
+exports/
